@@ -1,1 +1,28 @@
 /* Add your custom css here */
+/* styles.css */
+
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+label {  /*aligned the input fields and labels*/
+  display: inline-block;
+  width: 210px;
+  text-align: right;
+  margin-right: 10px; /* Adds space to the right of the label */
+}
+
+#calculate {  /*trying to line up the calc click button*/
+  position: absolute; /* or relative, fixed, sticky */
+  top: 170px; /* Distance from the top */
+  left: 219px; /* Distance from the left */
+}
+
+#output {
+  position: absolute;
+  top: 28%; /* Move to the vertical center */
+  left: 40%; /* Move to the horizontal center */
+  transform: translate(-50%, -50%); /* Adjust for element's size */
+  text-align: center; /* Optional for text alignment */
+}
